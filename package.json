@@ -1,0 +1,35 @@
+{
+  "name": "hld-review",
+  "version": "1.0.0",
+  "description": "CLI workflow for collecting and reviewing HLD documents",
+  "main": "dist/src/cli.js",
+  "bin": {
+    "hld-review": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/**/*.test.js",
+    "auth": "npm run build && node dist/src/cli.js auth",
+    "fetch": "npm run build && node dist/src/cli.js fetch",
+    "list-review-targets": "npm run build && node dist/src/cli.js list-review-targets",
+    "run": "npm run build && node dist/src/cli.js run",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "openai": "^6.33.0",
+    "playwright": "^1.59.1",
+    "prompts": "^2.4.2",
+    "turndown": "^7.2.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/prompts": "^2.4.9",
+    "@types/turndown": "^5.0.6",
+    "typescript": "^6.0.2"
+  }
+}

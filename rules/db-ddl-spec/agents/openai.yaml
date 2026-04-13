@@ -1,0 +1,4 @@
+interface:
+  display_name: "DB DDL Spec"
+  short_description: "Generate and review MySQL/Oracle DDL by company rules."
+  default_prompt: "Use $db-ddl-spec to generate or review MySQL or Oracle DDL against the company database modeling rules."
